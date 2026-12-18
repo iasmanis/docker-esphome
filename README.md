@@ -37,6 +37,29 @@ Once the container is running, you can verify the installation by running:
 esphome version
 ```
 
+### Project Layout
+
+This repository is only the dev environment and stays project-agnostic.
+Each ESPHome project is its own git repository, cloned into an `esphome-*`
+directory at the root:
+
+```
+docker-esphome/
+├── .devcontainer/
+├── esphome-panasonic-ac/   # separate repo
+├── esphome-moes-th/        # separate repo
+└── esphome-<project>/      # any other project
+```
+
+`esphome-*` directories are listed in `.gitignore`, so commit and push
+inside each project's own repo, not here.
+
+```bash
+git clone <project-repo-url> esphome-<project>
+cd esphome-<project>
+esphome compile <device>.yaml
+```
+
 ### Working with ESPHome
 
 You can now create and build ESPHome configurations:

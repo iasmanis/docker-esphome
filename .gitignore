@@ -1,3 +1,7 @@
+# ESPHome projects are separate git repos cloned into esphome-* directories;
+# this repo is only the dev environment and doesn't track them.
+/esphome-*/
+
 # ESPHome build artifacts
 .esphome/
 *.bin
